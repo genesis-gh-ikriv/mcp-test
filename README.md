@@ -1,2 +1,1 @@
-# mcp-test
-Test repository created via Genesis GitHub MCP integration
+this is a test repo created by Eve via github_mcp tool
